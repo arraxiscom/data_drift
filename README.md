@@ -1,5 +1,7 @@
 # data_drift
 
+See [KNOWN_ISSUES.md](KNOWN_ISSUES.md) for documented issues in the exported figures, summary JSON, and CUSUM normalization.
+
 Runnable **LedgerRoute** playground for production drift monitoring: synthetic expense-routing streams, PSI/KS/ECE metrics, changepoint detectors, and six notebooks you can run top-to-bottom.
 
 Companion to [The living model](https://arraxis.com/living-model/) on Arraxis. The library is `drift_lab`; notebooks show how practitioners wire monitoring layers without waiting on real production data.
